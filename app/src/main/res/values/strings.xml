@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">30 Days of Useless Superpowers</string>
+
+    <string name="day">Day #%1$d</string>
+
+    <!-- Day 1 -->
+    <string name="superpower_1_title">Microwave Foresight</string>
+    <string name="superpower_1_desc">You can sense exactly when the microwave is about to beep — but only within 2 seconds of it happening.</string>
+
+    <!-- Day 2 -->
+    <string name="superpower_2_title">Single Sock Vanisher</string>
+    <string name="superpower_2_desc">You always lose exactly one sock from a pair. No more, no less. A perfectly balanced curse.</string>
+
+    <!-- Day 3 -->
+    <string name="superpower_3_title">Battery Guessing ±50%</string>
+    <string name="superpower_3_desc">You can predict your phone’s battery level with an impressive inaccuracy of plus or minus fifty percent.</string>
+
+    <!-- Day 4 -->
+    <string name="superpower_4_title">0.1 Second Future Vision</string>
+    <string name="superpower_4_desc">You see the future 0.1 seconds ahead, which the brain needs 0.2 seconds to process. Useless but dramatic.</string>
+
+    <!-- Day 5 -->
+    <string name="superpower_5_title">Thursday Pigeon Speaker</string>
+    <string name="superpower_5_desc">You understand pigeon language, but only on Thursdays — and only if the pigeons feel like talking.</string>
+
+    <!-- Day 6 -->
+    <string name="superpower_6_title">Instant Intro Skipper</string>
+    <string name="superpower_6_desc">You can locate the “Skip Intro” button on Netflix faster than any human, regardless of UI changes.</string>
+
+    <!-- Day 7 -->
+    <string name="superpower_7_title">Alarm Silencer</string>
+    <string name="superpower_7_desc">You can stop an alarm clock with a single stare — but only if it’s already turned off.</string>
+
+    <!-- Day 8 -->
+    <string name="superpower_8_title">Fridge Whisperer</string>
+    <string name="superpower_8_desc">You can hear someone else’s fridge door closing from up to 3 kilometers away.</string>
+
+    <!-- Day 9 -->
+    <string name="superpower_9_title">Conditional Invisibility</string>
+    <string name="superpower_9_desc">You become completely invisible… as long as nobody is looking at you.</string>
+
+    <!-- Day 10 -->
+    <string name="superpower_10_title">Low-Level Levitation</string>
+    <string name="superpower_10_desc">You can levitate small objects up to 2 millimeters above a surface — but only when unobserved.</string>
+
+    <!-- Day 11 -->
+    <string name="superpower_11_title">Vague Memory Alert</string>
+    <string name="superpower_11_desc">You instantly know you forgot something, but never what exactly. Peak anxiety talent.</string>
+
+    <!-- Day 12 -->
+    <string name="superpower_12_title">WiFi Mind Control</string>
+    <string name="superpower_12_desc">You can turn WiFi off with your thoughts. Turning it back on? That’s the router’s responsibility.</string>
+
+    <!-- Day 13 -->
+    <string name="superpower_13_title">Static Teleportation</string>
+    <string name="superpower_13_desc">You can teleport to the exact place where you already are, accompanied by a subtle “pshh” sound.</string>
+
+    <!-- Day 14 -->
+    <string name="superpower_14_title">Micro Temperature Shift</string>
+    <string name="superpower_14_desc">You can turn water into slightly colder water. Barely noticeable but scientifically impressive.</string>
+
+    <!-- Day 15 -->
+    <string name="superpower_15_title">Yesterday\'s Weather Sense</string>
+    <string name="superpower_15_desc">You have perfect intuition about the weather — as long as it’s yesterday’s weather.</string>
+
+    <!-- Day 16 -->
+    <string name="superpower_16_title">Delayed Genius</string>
+    <string name="superpower_16_desc">You become extremely smart right after a conversation ends. Too late to be useful.</string>
+
+    <!-- Day 17 -->
+    <string name="superpower_17_title">Empty Mind Reader</string>
+    <string name="superpower_17_desc">You can read the thoughts of people who aren’t thinking about anything. It’s very quiet.</string>
+
+    <!-- Day 18 -->
+    <string name="superpower_18_title">Eyelash Detector</string>
+    <string name="superpower_18_desc">You instantly spot an eyelash in someone else’s eye — but never in your own.</string>
+
+    <!-- Day 19 -->
+    <string name="superpower_19_title">Lift Abandonment Sense</string>
+    <string name="superpower_19_desc">You always know when the elevator is going to close without you. It’s almost always.</string>
+
+    <!-- Day 20 -->
+    <string name="superpower_20_title">Invisible Breeze</string>
+    <string name="superpower_20_desc">You can summon a gentle breeze, but only when nobody is around to feel it.</string>
+
+    <!-- Day 21 -->
+    <string name="superpower_21_title">Micro Speed Booster</string>
+    <string name="superpower_21_desc">You can make websites load 0.0001% faster. A miracle of modern inefficiency.</string>
+
+    <!-- Day 22 -->
+    <string name="superpower_22_title">Cat Summoner (Kind Of)</string>
+    <string name="superpower_22_desc">You can summon a cat with your gaze — but only if it was already walking toward you.</string>
+
+    <!-- Day 23 -->
+    <string name="superpower_23_title">Shadow Extender</string>
+    <string name="superpower_23_desc">You can make your shadow one centimeter longer, but only during sunset.</string>
+
+    <!-- Day 24 -->
+    <string name="superpower_24_title">IKEA Comprehension Aura</string>
+    <string name="superpower_24_desc">You understand IKEA instructions perfectly… until you actually start assembling.</string>
+
+    <!-- Day 25 -->
+    <string name="superpower_25_title">Anxiety Whisperer</string>
+    <string name="superpower_25_desc">You can calm others by saying “It’s fine, don’t worry.” Doesn’t work on yourself.</string>
+
+    <!-- Day 26 -->
+    <string name="superpower_26_title">Instant Onion Tears</string>
+    <string name="superpower_26_desc">You can start crying from onions faster than any living creature. A dramatic talent.</string>
+
+    <!-- Day 27 -->
+    <string name="superpower_27_title">Phantom Notification Sense</string>
+    <string name="superpower_27_desc">You feel phone notifications before they arrive. They usually don’t arrive.</string>
+
+    <!-- Day 28 -->
+    <string name="superpower_28_title">Dreamtime Control</string>
+    <string name="superpower_28_desc">You can fully control time — but only while dreaming.</string>
+
+    <!-- Day 29 -->
+    <string name="superpower_29_title">Bag Identification Master</string>
+    <string name="superpower_29_desc">You can tell a regular plastic bag from an IKEA one at a glance. The rarest of gifts.</string>
+
+    <!-- Day 30 -->
+    <string name="superpower_30_title">Legend Among Strangers</string>
+    <string name="superpower_30_desc">You’re a legend to people who don’t know you. Universally admired for no reason.</string>
+</resources>
